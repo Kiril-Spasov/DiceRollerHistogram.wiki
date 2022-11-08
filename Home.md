@@ -1,2 +1,2 @@
-![](https://drive.google.com/file/d/1qtt5k9IPKtJ8FQJCtcJhwgdldDJ9k851/view?usp=share_link)
-![](https://drive.google.com/file/d/17F6ovTlE_w78Dcx6kSojB8rw6Ls4gETm/view?usp=sharing)
+![DiceRollerCapture1](https://user-images.githubusercontent.com/105850016/200521514-9f803db1-d69b-45b4-b81d-42c42dd83c64.PNG)
+![DiceRollerCapture2](https://user-images.githubusercontent.com/105850016/200521598-b7776bbd-7703-4ff9-9fda-80fc3a0646a4.PNG)
